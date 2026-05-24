@@ -2,10 +2,6 @@ import java.text.NumberFormat;
 import java.util.Locale;
 import java.util.Scanner;
 
-/**
- *
- * @author Zain
- */
 class Menu {
 
     String nama;
